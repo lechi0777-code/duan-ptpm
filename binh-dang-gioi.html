@@ -1,0 +1,901 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Tháng hành động vì bình đẳng giới và phòng ngừa, ứng phó với bạo lực trên cơ sở giới năm 2026 tại xã Tây Khánh Vĩnh.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="vi_VN">
+
+<meta property="og:title" content="Tháng hành động vì Bình đẳng giới năm 2026 – Tây Khánh Vĩnh">
+
+<meta property="og:description" content="Lan tỏa yêu thương – Thúc đẩy bình đẳng giới. Chung tay phòng ngừa, ứng phó với bạo lực trên cơ sở giới.">
+
+<meta property="og:image" content="https://lechi0777-code.github.io/duan-ptpm/img/anh-dai-dien-binh-dang-gioi-2026.png">
+
+<meta property="og:image:alt" content="Tháng hành động vì Bình đẳng giới năm 2026">
+
+<meta name="twitter:card" content="summary_large_image">
+
+<title>Tháng hành động vì Bình đẳng giới 2026 | Tây Khánh Vĩnh</title>
+
+<style>
+:root {
+    --orange: #ed7625;
+    --orange-dark: #c95716;
+    --cream: #fff7ef;
+    --blue: #174d72;
+    --pink: #e98da9;
+    --text: #354052;
+    --white: #ffffff;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--text);
+    line-height: 1.7;
+    background: #fffaf6;
+}
+
+.topbar {
+    background: var(--blue);
+    color: white;
+    text-align: center;
+    padding: 9px 15px;
+    font-size: 14px;
+    letter-spacing: .3px;
+}
+
+header {
+    background: white;
+    padding: 18px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 22px;
+    border-bottom: 3px solid var(--orange);
+}
+
+.header-logo {
+    width: 95px;
+    height: 95px;
+    object-fit: contain;
+}
+
+.header-text {
+    text-align: center;
+}
+
+.header-text h2 {
+    color: var(--blue);
+    font-size: 21px;
+    margin-bottom: 4px;
+}
+
+.header-text p {
+    color: #687386;
+    font-size: 14px;
+}
+
+nav {
+    background: var(--orange);
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 5px 10px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 3px 10px #00000015;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 12px 15px;
+    font-size: 14px;
+    font-weight: bold;
+    transition: .2s;
+}
+
+nav a:hover {
+    background: var(--orange-dark);
+    border-radius: 5px;
+}
+
+.hero {
+    min-height: 510px;
+    padding: 80px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background:
+        linear-gradient(120deg, rgba(174,68,12,.90), rgba(237,118,37,.83)),
+        url("img/ubnd-tay-khanh-vinh.png") center/cover;
+    color: white;
+}
+
+.hero-content {
+    max-width: 1000px;
+}
+
+.hero-label {
+    display: inline-block;
+    background: white;
+    color: var(--orange-dark);
+    padding: 8px 22px;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 22px;
+}
+
+.hero h1 {
+    font-size: clamp(30px, 5vw, 52px);
+    line-height: 1.25;
+    margin-bottom: 22px;
+    text-transform: uppercase;
+    text-shadow: 1px 3px 5px #76330d55;
+}
+
+.hero h2 {
+    font-size: clamp(19px, 3vw, 27px);
+    font-weight: 500;
+    line-height: 1.5;
+    margin-bottom: 25px;
+}
+
+.hero-theme {
+    background: #ffffff20;
+    border: 1px solid #ffffff80;
+    border-radius: 12px;
+    padding: 18px;
+    max-width: 850px;
+    margin: 0 auto 25px;
+    font-size: 19px;
+    font-weight: bold;
+}
+
+.date {
+    font-size: 19px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+section {
+    padding: 65px 7%;
+    scroll-margin-top: 65px;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.section-title span {
+    color: var(--orange);
+    font-size: 14px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.section-title h2 {
+    color: var(--blue);
+    font-size: clamp(25px, 4vw, 34px);
+    margin-top: 8px;
+}
+
+.section-title::after {
+    content: "";
+    display: block;
+    width: 75px;
+    height: 4px;
+    background: var(--orange);
+    border-radius: 5px;
+    margin: 14px auto 0;
+}
+
+.intro {
+    background: white;
+}
+
+.intro-content {
+    max-width: 1000px;
+    margin: auto;
+    text-align: center;
+    font-size: 17px;
+}
+
+.intro-content p {
+    margin-bottom: 16px;
+}
+
+.highlight {
+    color: var(--orange-dark);
+    font-weight: bold;
+}
+
+.theme-box {
+    background: var(--cream);
+    border-left: 5px solid var(--orange);
+    padding: 25px;
+    border-radius: 8px;
+    margin-top: 25px;
+    font-size: 19px;
+    color: var(--blue);
+    font-weight: bold;
+    text-align: center;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 22px;
+    max-width: 1150px;
+    margin: auto;
+}
+
+.card {
+    background: white;
+    padding: 27px 23px;
+    border-radius: 13px;
+    box-shadow: 0 5px 20px #263b4d12;
+    border-top: 4px solid var(--orange);
+    transition: .25s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px #263b4d20;
+}
+
+.card .icon {
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+.card h3 {
+    color: var(--blue);
+    font-size: 19px;
+    margin-bottom: 10px;
+}
+
+.messages {
+    background: #fff2e8;
+}
+
+.message-card {
+    background: white;
+    border-radius: 12px;
+    padding: 22px;
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    box-shadow: 0 4px 14px #0000000b;
+    border-left: 4px solid var(--orange);
+}
+
+.message-number {
+    background: var(--orange);
+    color: white;
+    min-width: 37px;
+    height: 37px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+
+.message-card p {
+    font-weight: bold;
+    color: var(--blue);
+}
+
+.work {
+    background: white;
+}
+
+.violence {
+    background: #fff2f6;
+}
+
+.info-box {
+    max-width: 1000px;
+    margin: auto;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px #0000000d;
+}
+
+.info-box h3 {
+    color: var(--orange-dark);
+    font-size: 21px;
+    margin: 20px 0 8px;
+}
+
+.info-box h3:first-child {
+    margin-top: 0;
+}
+
+.info-box ul {
+    padding-left: 23px;
+}
+
+.info-box li {
+    margin: 9px 0;
+}
+
+.local {
+    background: var(--cream);
+}
+
+.photo-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+    max-width: 1050px;
+    margin: auto;
+}
+
+.photo-card {
+    background: white;
+    border-radius: 13px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px #00000015;
+    text-align: center;
+}
+
+.photo-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+}
+
+.photo-card h3 {
+    padding: 17px 10px;
+    color: var(--blue);
+}
+
+.notice {
+    max-width: 1000px;
+    margin: 30px auto 0;
+    text-align: center;
+    color: #6a7180;
+    font-style: italic;
+}
+
+.documents {
+    background: white;
+}
+
+.document-list {
+    max-width: 950px;
+    margin: auto;
+    display: grid;
+    gap: 15px;
+}
+
+.document-item {
+    background: var(--cream);
+    padding: 20px;
+    border-radius: 9px;
+    border-left: 4px solid var(--orange);
+}
+
+.document-item strong {
+    color: var(--blue);
+}
+
+footer {
+    background: var(--blue);
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+footer h2 {
+    font-size: 23px;
+    margin-bottom: 10px;
+}
+
+footer p {
+    margin: 6px 0;
+    color: #e8edf2;
+}
+
+.footer-bottom {
+    border-top: 1px solid #ffffff35;
+    margin-top: 25px;
+    padding-top: 18px;
+    font-size: 13px;
+}
+
+.backtop {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    background: var(--orange);
+    color: white;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 23px;
+    box-shadow: 0 3px 12px #00000030;
+}
+
+@media(max-width:650px) {
+    header {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .header-logo {
+        width: 75px;
+        height: 75px;
+    }
+
+    nav a {
+        padding: 9px;
+        font-size: 12px;
+    }
+
+    .hero {
+        min-height: 480px;
+        padding: 55px 18px;
+    }
+
+    section {
+        padding: 48px 5%;
+    }
+
+    .hero-theme {
+        font-size: 16px;
+    }
+}
+.campaign-logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto 22px;
+}
+.campaign-logo img {
+    width: 180px;
+    height: 180px;
+    object-fit: contain;
+    background: white;
+    border-radius: 50%;
+    padding: 8px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+}
+.header-image img {
+    width: 120px;
+    height: 90px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 2px solid white;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+}
+.music-player {
+    position: fixed;
+    right: 25px;
+    bottom: 90px;
+    z-index: 9999;
+}
+
+#musicBtn {
+    width: 48px;
+    height: 48px;
+    border: none;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #f39a35, #e87524);
+    color: white;
+    font-size: 23px;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(180, 90, 20, 0.3);
+    transition: 0.3s;
+}
+
+#musicBtn:hover {
+    transform: scale(1.12);
+}
+
+#musicBtn.playing {
+    animation: musicPulse 1.5s infinite;
+}
+
+@keyframes musicPulse {
+    0%, 100% {
+        box-shadow: 0 0 0 0 rgba(243, 154, 53, 0.5);
+    }
+    50% {
+        box-shadow: 0 0 0 10px rgba(243, 154, 53, 0);
+    }
+}
+.music-caption {
+font-size: 13px;
+font-weight: 600;
+color: #d97706;
+margin-right: 10px;
+letter-spacing: 0.3px;
+}
+.author-credit {
+    text-align: center;
+    padding: 25px 15px;
+    margin-top: 35px;
+    background: linear-gradient(135deg, #fff3e0, #ffe0b2);
+    border-top: 3px solid #e98b32;
+    color: #8a4b16;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.author-credit p {
+    margin: 5px 0;
+}
+
+.author-credit p:last-child {
+    color: #c45b16;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="topbar">
+    LAN TỎA YÊU THƯƠNG – THÚC ĐẨY BÌNH ĐẲNG – CHUNG TAY PHÒNG NGỪA BẠO LỰC
+</div>
+
+<header>
+    <div class="header-content">
+
+
+        <div class="header-text">
+            <h2>ỦY BAN NHÂN DÂN XÃ TÂY KHÁNH VĨNH</h2>
+            <p>TRẠM Y TẾ XÃ TÂY KHÁNH VĨNH</p>
+            <p>Đoàn kết – Bình đẳng – Phát triển bền vững</p>
+        </div>
+
+    </div>
+</header>
+
+<nav>
+    <a href="#trangchu">Trang chủ</a>
+    <a href="#gioithieu">Giới thiệu</a>
+    <a href="#thongdiep">Thông điệp</a>
+    <a href="#laodong">Bình đẳng trong lao động</a>
+    <a href="#phongngua">Phòng ngừa bạo lực</a>
+    <a href="#hoatdong">Hoạt động địa phương</a>
+    <a href="#vanban">Văn bản</a>
+</nav>
+
+<div class="hero" id="trangchu">
+    <div class="hero-content">
+
+    <div class="campaign-logo">
+        <img src="img/logo-trai-tim-binh-dang-gioi.jpg"
+             alt="Biểu tượng chính thức Tháng hành động vì bình đẳng giới năm 2026">
+    </div>
+
+    <div class="hero-label">THÁNG HÀNH ĐỘNG NĂM 2026</div>
+    
+
+        <h1>BÌNH ĐẲNG GIỚI</h1>
+
+        <h2>
+            THÁNG HÀNH ĐỘNG VÌ BÌNH ĐẲNG GIỚI<br>
+            VÀ PHÒNG NGỪA, ỨNG PHÓ VỚI<br>
+            BẠO LỰC TRÊN CƠ SỞ GIỚI
+        </h2>
+
+        <div class="hero-theme">
+            “Bình đẳng giới trong lao động, sản xuất – động lực tăng trưởng kinh tế,
+            bảo đảm tiến bộ và công bằng xã hội”
+        </div>
+
+        <div class="date">15/11/2026 – 15/12/2026</div>
+    </div>
+</div>
+
+<section class="intro" id="gioithieu">
+    <div class="section-title">
+        <span>Cùng chung tay hành động</span>
+        <h2>Ý nghĩa Tháng hành động</h2>
+    </div>
+
+    <div class="intro-content">
+        <p>
+            Tháng hành động vì bình đẳng giới và phòng ngừa, ứng phó với bạo lực
+            trên cơ sở giới năm 2026 là dịp nâng cao nhận thức, trách nhiệm của
+            các cấp, các ngành, tổ chức, gia đình và toàn xã hội trong thực hiện
+            bình đẳng giới.
+        </p>
+
+        <p>
+            Bình đẳng giới không chỉ là quyền của mỗi người mà còn là nền tảng
+            để phát huy năng lực, cơ hội và sự đóng góp của phụ nữ và nam giới
+            trong lao động, sản xuất, phát triển kinh tế và xây dựng gia đình
+            hạnh phúc.
+        </p>
+
+        <p>
+            Mỗi cá nhân, gia đình và cộng đồng hãy cùng hành động để xây dựng
+            môi trường sống an toàn, tôn trọng, không phân biệt đối xử và
+            không có bạo lực trên cơ sở giới.
+        </p>
+
+        <div class="theme-box">
+            Chủ đề năm 2026:<br>
+            “Bình đẳng giới trong lao động, sản xuất – động lực tăng trưởng
+            kinh tế, bảo đảm tiến bộ và công bằng xã hội”
+        </div>
+    </div>
+</section>
+
+<section class="messages" id="thongdiep">
+    <div class="section-title">
+        <span>15 thông điệp chính thức</span>
+        <h2>Thông điệp truyền thông năm 2026</h2>
+    </div>
+
+    <div class="cards">
+
+        <div class="message-card"><div class="message-number">1</div><p>Hưởng ứng Tháng hành động vì bình đẳng giới và phòng ngừa, ứng phó với bạo lực trên cơ sở giới năm 2026!</p></div>
+
+        <div class="message-card"><div class="message-number">2</div><p>Hưởng ứng Ngày Quốc tế xóa bỏ bạo lực đối với phụ nữ 25/11/2026!</p></div>
+
+        <div class="message-card"><div class="message-number">3</div><p>Bình đẳng giới trong lao động, sản xuất - động lực tăng trưởng kinh tế, bảo đảm tiến bộ và công bằng xã hội!</p></div>
+
+        <div class="message-card"><div class="message-number">4</div><p>Không ai bị bỏ lại phía sau trong thụ hưởng thành quả lao động và phát triển!</p></div>
+
+        <div class="message-card"><div class="message-number">5</div><p>Bình đẳng giới: Chung sức phát triển, chia sẻ thành công!</p></div>
+
+        <div class="message-card"><div class="message-number">6</div><p>Bình đẳng giới: Cùng lao động, cùng sáng tạo, cùng phát triển!</p></div>
+
+        <div class="message-card"><div class="message-number">7</div><p>Nam giới tiên phong thúc đẩy bình đẳng giới và phòng ngừa, ứng phó với bạo lực trên cơ sở giới!</p></div>
+
+        <div class="message-card"><div class="message-number">8</div><p>Thúc đẩy bình đẳng giới và nâng cao năng lực, quyền năng kinh tế cho phụ nữ!</p></div>
+
+        <div class="message-card"><div class="message-number">9</div><p>Đảm bảo an sinh xã hội là nền tảng thúc đẩy bình đẳng giới và phát triển bền vững đất nước!</p></div>
+
+        <div class="message-card"><div class="message-number">10</div><p>Hành động ngay hôm nay, bình đẳng giới trong tầm tay!</p></div>
+
+        <div class="message-card"><div class="message-number">11</div><p>Chấm dứt bạo lực, vun đắp và lan tỏa yêu thương!</p></div>
+
+        <div class="message-card"><div class="message-number">12</div><p>Chủ động phòng ngừa và ứng phó với bạo lực, xâm hại tình dục đối với phụ nữ và trẻ em!</p></div>
+
+        <div class="message-card"><div class="message-number">13</div><p>Kiên quyết đấu tranh với các hành vi phân biệt đối xử và bạo lực trên không gian mạng!</p></div>
+
+        <div class="message-card"><div class="message-number">14</div><p>Hãy hành động vì cộng đồng bình đẳng, văn minh, an toàn và không bạo lực!</p></div>
+
+        <div class="message-card"><div class="message-number">15</div><p>Nam, nữ bình đẳng, xã hội văn minh, gia đình hạnh phúc!</p></div>
+
+    </div>
+</section>
+
+<section class="work" id="laodong">
+    <div class="section-title">
+        <span>Cơ hội bình đẳng cho mọi người</span>
+        <h2>Bình đẳng giới trong lao động, sản xuất</h2>
+    </div>
+
+    <div class="cards">
+        <div class="card">
+            <div class="icon">🤝</div>
+            <h3>Cơ hội bình đẳng</h3>
+            <p>Phụ nữ và nam giới được tạo điều kiện bình đẳng trong học tập, việc làm, đào tạo nghề và phát triển năng lực.</p>
+        </div>
+
+        <div class="card">
+            <div class="icon">🌱</div>
+            <h3>Cùng phát triển kinh tế</h3>
+            <p>Khuyến khích phụ nữ tham gia lao động, sản xuất, kinh doanh và đóng góp tích cực vào phát triển kinh tế gia đình, địa phương.</p>
+        </div>
+
+        <div class="card">
+            <div class="icon">⚖️</div>
+            <h3>Không phân biệt đối xử</h3>
+            <p>Tôn trọng năng lực, quyền và lợi ích hợp pháp của mỗi người; không phân biệt đối xử về giới trong lao động.</p>
+        </div>
+
+        <div class="card">
+            <div class="icon">🏡</div>
+            <h3>Chia sẻ trách nhiệm</h3>
+            <p>Nam và nữ cùng chia sẻ công việc gia đình, chăm sóc con cái và xây dựng gia đình tiến bộ, hạnh phúc.</p>
+        </div>
+    </div>
+</section>
+
+<section class="violence" id="phongngua">
+    <div class="section-title">
+        <span>An toàn – Tôn trọng – Yêu thương</span>
+        <h2>Phòng ngừa và ứng phó với bạo lực trên cơ sở giới</h2>
+    </div>
+
+    <div class="info-box">
+        <h3>Nhận diện hành vi bạo lực</h3>
+        <ul>
+            <li>Bạo lực thể chất, đánh đập, hành hạ hoặc gây tổn hại sức khỏe.</li>
+            <li>Bạo lực tinh thần, xúc phạm, đe dọa, kiểm soát và cô lập người khác.</li>
+            <li>Bạo lực tình dục, xâm hại tình dục và các hành vi xâm phạm quyền tự do thân thể.</li>
+            <li>Bạo lực kinh tế, kiểm soát hoặc tước đoạt trái pháp luật các nguồn lực kinh tế.</li>
+            <li>Quấy rối, đe dọa, xúc phạm và bạo lực trên không gian mạng.</li>
+        </ul>
+
+        <h3>Chủ động phòng ngừa</h3>
+        <ul>
+            <li>Tôn trọng quyền, danh dự, nhân phẩm và sự an toàn của mỗi người.</li>
+            <li>Không im lặng, không bao che và không dung túng cho hành vi bạo lực.</li>
+            <li>Quan tâm, bảo vệ phụ nữ, trẻ em và những người có nguy cơ bị bạo lực.</li>
+            <li>Chia sẻ thông tin, tìm kiếm sự hỗ trợ từ cơ quan, tổ chức có trách nhiệm khi cần thiết.</li>
+        </ul>
+
+        <h3>Cùng xây dựng cộng đồng an toàn</h3>
+        <p>
+            Mỗi người hãy trở thành một tuyên truyền viên tích cực,
+            góp phần xây dựng môi trường sống bình đẳng, văn minh,
+            không định kiến giới và không có bạo lực.
+        </p>
+    </div>
+</section>
+
+<section class="local" id="hoatdong">
+    <div class="section-title">
+        <span>Chung tay vì cộng đồng</span>
+        <h2>Truyền thông tại xã Tây Khánh Vĩnh</h2>
+    </div>
+
+    <div class="photo-grid">
+
+        <div class="photo-card">
+            <img src="img/ubnd-tay-khanh-vinh.png"
+                 alt="Trụ sở UBND xã Tây Khánh Vĩnh"
+                 onerror="this.style.display='none'">
+            <h3>Ủy ban nhân dân xã Tây Khánh Vĩnh</h3>
+        </div>
+
+        <div class="photo-card">
+            <img src="img/tram-y-te-tay-khanh-vinh.png"
+                 alt="Trạm Y tế xã Tây Khánh Vĩnh"
+                 onerror="this.style.display='none'">
+            <h3>Trạm Y tế xã Tây Khánh Vĩnh</h3>
+        </div>
+
+    </div>
+
+    <div class="notice">
+        Các hoạt động truyền thông, tuyên truyền và hình ảnh thực tế tại địa phương
+        sẽ được cập nhật trong thời gian triển khai Tháng hành động.
+    </div>
+</section>
+
+<section class="documents" id="vanban">
+    <div class="section-title">
+        <span>Cơ sở triển khai</span>
+        <h2>Văn bản chỉ đạo</h2>
+    </div>
+
+    <div class="document-list">
+
+        <div class="document-item">
+            <strong>Kế hoạch số 13369/KH-UBND ngày 28/10/2026 của UBND tỉnh Khánh Hòa</strong>
+            <p>Về triển khai Tháng hành động vì bình đẳng giới và phòng ngừa, ứng phó với bạo lực trên cơ sở giới năm 2026.</p>
+        </div>
+
+        <div class="document-item">
+            <strong>Công văn số 10524/SNV-XDCQ&CTTN ngày 01/11/2026 của Sở Nội vụ tỉnh Khánh Hòa</strong>
+            <p>Về triển khai Tháng hành động vì bình đẳng giới và phòng ngừa, ứng phó với bạo lực trên cơ sở giới năm 2026.</p>
+        </div>
+
+        <div class="document-item">
+            <strong>Công văn số 3305/UBND-VHXH ngày 04/11/2026 của UBND xã Tây Khánh Vĩnh</strong>
+            <p>Về việc triển khai Tháng hành động vì bình đẳng giới và phòng ngừa, ứng phó với bạo lực trên cơ sở giới năm 2026 trên địa bàn xã.</p>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    <h2>BÌNH ĐẲNG GIỚI – CHUNG TAY HÀNH ĐỘNG</h2>
+
+    <p>ỦY BAN NHÂN DÂN XÃ TÂY KHÁNH VĨNH</p>
+    <p>TRẠM Y TẾ XÃ TÂY KHÁNH VĨNH</p>
+
+    <p>Vì một cộng đồng bình đẳng, an toàn, văn minh và hạnh phúc.</p>
+
+    <div class="footer-bottom">
+        Tháng hành động vì bình đẳng giới năm 2026<br>
+        15/11/2026 – 15/12/2026
+    </div>
+</footer>
+
+<a href="#trangchu" class="backtop" title="Về đầu trang">↑</a>
+
+<div class="music-player">
+
+<span class="music-caption">
+    🎶 Giai điệu yêu thương – Lan tỏa thông điệp bình đẳng giới
+</span>
+
+<button id="musicBtn" title="Phát nhạc">
+    🎵
+</button>
+
+<iframe
+    id="youtubeMusic"
+    width="0"
+    height="0"
+    src="https://www.youtube.com/embed/xbidCoBaj_E?enablejsapi=1&loop=1&playlist=xbidCoBaj_E"
+    title="Đại đoàn kết toàn dân tộc - Việt Nam bừng sáng"
+    allow="autoplay; encrypted-media">
+</iframe>
+
+</div>
+
+<script>
+const musicBtn = document.getElementById("musicBtn");
+const youtubeMusic = document.getElementById("youtubeMusic");
+
+let isPlaying = false;
+
+musicBtn.addEventListener("click", function() {
+
+    if (!isPlaying) {
+        youtubeMusic.contentWindow.postMessage(
+            JSON.stringify({
+                event: "command",
+                func: "playVideo",
+                args: []
+            }), "*"
+        );
+
+        musicBtn.classList.add("playing");
+        musicBtn.title = "Tạm dừng nhạc";
+        isPlaying = true;
+
+    } else {
+        youtubeMusic.contentWindow.postMessage(
+            JSON.stringify({
+                event: "command",
+                func: "pauseVideo",
+                args: []
+            }), "*"
+        );
+
+        musicBtn.classList.remove("playing");
+        musicBtn.title = "Phát nhạc";
+        isPlaying = false;
+    }
+
+});
+</script>
+<div class="author-credit">
+    <p>Đơn vị thực hiện: UBND xã Tây Khánh Vĩnh - Trạm Y tế  Tây Khánh Vĩnh</p>
+    <p>Biên soạn và thiết kế: Nguyễn Thị Lệ Chi</p>
+    <p>© 2026 – Bản quyền nội dung</p>
+    <p>🧡 Lan tỏa yêu thương – Thúc đẩy bình đẳng giới</p>
+</div>
+</body>
+</html>
+
