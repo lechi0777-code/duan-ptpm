@@ -842,17 +842,12 @@ letter-spacing: 0.3px;
     🎵
 </button>
 
-<iframe
-    id="youtubeMusic"
-    width="0"
-    height="0"
-    src="https://www.youtube.com/embed/xbidCoBaj_E?enablejsapi=1&loop=1&playlist=xbidCoBaj_E"
-    title="Đại đoàn kết toàn dân tộc - Việt Nam bừng sáng"
-    allow="autoplay; encrypted-media">
-</iframe>
+<audio id="youtubeMusic" loop preload="auto">
+    <source src="audio/nhac-nen-binh-dang-gioi.mp3" type="audio/mpeg">
+    Trình duyệt không hỗ trợ phát nhạc.
+</audio>
 
 </div>
-
 <script>
 const musicBtn = document.getElementById("musicBtn");
 const youtubeMusic = document.getElementById("youtubeMusic");
@@ -862,34 +857,36 @@ let isPlaying = false;
 musicBtn.addEventListener("click", function() {
 
     if (!isPlaying) {
-        youtubeMusic.contentWindow.postMessage(
-            JSON.stringify({
-                event: "command",
-                func: "playVideo",
-                args: []
-            }), "*"
-        );
 
-        musicBtn.classList.add("playing");
-        musicBtn.title = "Tạm dừng nhạc";
-        isPlaying = true;
+        youtubeMusic.play()
+        .then(function() {
+            musicBtn.classList.add("playing");
+            musicBtn.title = "Tạm dừng nhạc";
+            isPlaying = true;
+        })
+        .catch(function(error) {
+            console.log("Không thể phát nhạc:", error);
+        });
 
     } else {
-        youtubeMusic.contentWindow.postMessage(
-            JSON.stringify({
-                event: "command",
-                func: "pauseVideo",
-                args: []
-            }), "*"
-        );
+
+        youtubeMusic.pause();
 
         musicBtn.classList.remove("playing");
         musicBtn.title = "Phát nhạc";
         isPlaying = false;
+
     }
 
 });
+
+youtubeMusic.addEventListener("ended", function() {
+    musicBtn.classList.remove("playing");
+    musicBtn.title = "Phát nhạc";
+    isPlaying = false;
+});
 </script>
+
 <div class="author-credit">
     <p>Đơn vị thực hiện: UBND xã Tây Khánh Vĩnh - Trạm Y tế  Tây Khánh Vĩnh</p>
     <p>Biên soạn và thiết kế: Nguyễn Thị Lệ Chi</p>
